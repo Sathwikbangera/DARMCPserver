@@ -1,0 +1,21 @@
+{
+	"servers": {
+		"codeServer": {
+			"type": "stdio",
+			"command": "dotnet",
+			"args": [
+				"run",
+				"--project",
+				"."
+			],
+			"env": {
+				"WEATHER_CHOICES": "sunny,humid,freezing,perfect"
+			}
+		},
+		"local-mcp-server": {
+			"type": "sse",
+			"url": "http://localhost:5000/mcp"
+		}
+	},
+	"inputs": []
+}
